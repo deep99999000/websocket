@@ -1,0 +1,15 @@
+{
+	"type": "module",
+	"dependencies": {
+		"@langchain/core": "^1.1.8",
+		"@langchain/ollama": "^1.1.0",
+		"@openrouter/sdk": "^0.3.11",
+		"dotenv": "^17.2.3",
+		"express": "^5.2.1",
+		"langchain": "^1.2.3",
+		"ollama": "^0.6.3",
+		"pg": "^8.16.3",
+		"socket.io": "^4.8.3",
+		"zod": "^4.2.1"
+	}
+}
